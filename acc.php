@@ -121,7 +121,7 @@ else {
  <!-- AFFICHAGE DU JUMBOTRON -->
 <div class="jumbotron jumbotron-fluid text-white" style="background-image: url('./images/school.jpg'); background-size: cover; background-position: center">
  
-    <div class="display-4 pl-2"   style="color:white">Bienvenue à<br/> TDM-Classroom.</div>
+    <div class="display-4 pl-2"   style="color:white">Bienvenue à<br/> DEV101-Classroom.</div>
    
 </div>
  
@@ -197,7 +197,7 @@ else {
 
 <footer>
  <div class="container m-5 mx-auto text-center" style="background-color: #444">
-               <h3 style="font-family:Georgia" class="text-white">TDM-Classroom <span style="color:orange;font-size:50">.</span></h3>
+               <h3 style="font-family:Georgia" class="text-white">DEV101-Classroom <span style="color:orange;font-size:50">.</span></h3>
                 <div>Copyright © Tous droits reservés.</div>
 			</div>
 
