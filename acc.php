@@ -76,7 +76,7 @@ else {
 
     <nav  class="navbar navbar-dark navbar-expand-sm bg-dark pl-5">
      <a class="text-white" style="text-decoration:none" href="#">
-	 <h1 style="font-family:Georgia">TDM-Classroom <span style="color:orange">.</span></h1></a>
+	 <h1 style="font-family:Georgia">DEV101-Classroom <span style="color:orange">.</span></h1></a>
     
     <button class="navbar-toggler" data-toggle="collapse" data-target="#menu">
       <span class="navbar-toggler-icon"></span>
